@@ -3,7 +3,7 @@
 ### About me
 
 Asuka is slowly consuming me  
-I like Fanta, I accept it as payment 🐦
+I like Fanta and Chaufa, I accept it as payment 🐦
 
 All of me (info, contact, blog etc) on discajapon.com!!
 
