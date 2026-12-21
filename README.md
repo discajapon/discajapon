@@ -1,6 +1,6 @@
-<img align="right" width="230" src="asuka.gif" alt="Asuka Langley" />
-
 # disca_japon
+
+<img align="right" width="320" src="asuka-shinji.gif" alt="Asuka Langley and Shinji Ikari" />
 
 ### About me
 
