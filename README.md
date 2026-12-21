@@ -1,4 +1,4 @@
-<img align="right" width="230" src="https://tenor.com" alt="Asuka Langley" />
+<img align="right" width="230" src="asuka.gif" alt="Asuka Langley" />
 
 # disca_japon
 
